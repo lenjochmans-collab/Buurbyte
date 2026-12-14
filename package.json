@@ -1,0 +1,5 @@
+{
+  "name": "buurbyte",
+  "private": true,
+  "workspaces": ["frontend", "backend"]
+}
